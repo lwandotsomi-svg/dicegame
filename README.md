@@ -1,11 +1,19 @@
-<div align="center">
+# Neon Dice Roller
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A high-performance, mobile-responsive dice game with realistic physics-based animations and a sleek hardware-inspired interface.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- **3D Physics-Inspired Animations:** Dice roll with realistic rotations and scaling using `motion`.
+- **Hardware Aesthetic:** A dark, high-contrast UI with neon accents, custom typography, and a grid-based layout.
+- **2-Player Battle Mode:** Race to 50 points in a turn-based competitive mode.
+- **Roll History:** Keep track of your recent rolls with a sleek history panel.
+- **Responsive Design:** Optimized for both mobile and desktop.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tech Stack
+- React 19
+- Tailwind CSS 4
+- Framer Motion
+- Lucide React
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## Author
+Developed by **Lwando Tsomi**.
